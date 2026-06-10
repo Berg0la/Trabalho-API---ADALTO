@@ -9,9 +9,11 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "module",
+  "type": "commonjs",
   "dependencies": {
     "express": "^5.2.1",
-    "mysql2": "^3.22.5"
+    "http-errors": "^2.0.1",
+    "knex": "^3.2.10",
+    "mysql": "^2.18.1"
   }
 }
